@@ -5,6 +5,6 @@
 - [Home](wiki)
 - [Getting Started](../wiki/Getting-started)
 - [Group A](../wiki/Group-A)
-  - [File 1](../Group-A/File-1)
-  - [File 2](../Group-A/File-2)
+  - [File 1](../wiki/File-1)
+  - [File 2](../wiki/File-2)
 
